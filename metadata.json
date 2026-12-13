@@ -1,0 +1,6 @@
+{
+  "name": "VYROX VPN",
+  "description": "Privacy-focused native Android VPN client with Smart Auto server discovery via VPN Gate, native OpenVPN 3 tunneling, and Dark/Light Glassmorphism UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
